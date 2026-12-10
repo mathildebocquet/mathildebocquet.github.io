@@ -1,4 +1,4 @@
-Les exercices et corrections seront publiés une fois les colles concernées passées (eh oui, ça m'embêterait que vous prépariez les exercices en avance...).
+Les exercices et corrections seront publiés une fois les colles concernées passées.
 
 [Colle 1](../pdf/MPSI_2026_semaine_1.pdf): Raisonnements par récurrence, par l'absurde, par analyse synthèse, résolutions d'équations et inéquations.
 
@@ -19,3 +19,5 @@ Les exercices et corrections seront publiés une fois les colles concernées pas
 [Colle 9](../pdf/MPSI_Semaine_9_2026.pdf): Arithmétique.
 
 [Colle 10](../pdf/MPSI_Semaine_10_2026.pdf): Nombres réels et suites.
+
+[Colle 11](../pdf/MPSI_Semaine_11_2026.pdf): Suites.
