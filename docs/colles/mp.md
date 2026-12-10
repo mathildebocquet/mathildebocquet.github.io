@@ -1,6 +1,6 @@
-Les exercices de colles et corrections seront publiés une fois les colles concernées passées (eh oui, ça m'embêterait que vous prépariez les exercices en avance...).
+Les exercices de colles et corrections seront publiés une fois les colles concernées passées.
 
-Pour vous faire patienter je vous laisse tout de même quelques exercices donnés en oraux blancs:
+
 [Oraux blancs](../pdf/Oraux_blancs_MP_3.pdf)
 
 [Colle 1](../pdf/MP_Semaine_1_2026.pdf): Intégrales généralisées et séries.
@@ -20,3 +20,5 @@ Pour vous faire patienter je vous laisse tout de même quelques exercices donné
 [Colle 8](../pdf/MP_Semaine_8_2026.pdf): Réduction 2.
 
 [Colle 9](../pdf/MP_Semaine_9_2026.pdf): Espaces vectoriels normés 1.
+
+[Colle 11](../pdf/MP_Semaine_11_2026.pdf): Espaces vectoriels normés et topologie.
