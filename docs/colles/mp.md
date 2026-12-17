@@ -22,3 +22,5 @@ Les exercices de colles et corrections seront publiés une fois les colles conce
 [Colle 9](../pdf/MP_Semaine_9_2026.pdf): Espaces vectoriels normés 1.
 
 [Colle 11](../pdf/MP_Semaine_11_2026.pdf): Espaces vectoriels normés et topologie.
+
+[Colle 12](../pdf/MP_Semaine_11_2026.pdf): Espaces vectoriels normés et topologie.
