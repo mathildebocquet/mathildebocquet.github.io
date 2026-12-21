@@ -21,3 +21,5 @@ Les exercices et corrections seront publiés une fois les colles concernées pas
 [Colle 10](../pdf/MPSI_Semaine_10_2026.pdf): Nombres réels et suites.
 
 [Colle 11](../pdf/MPSI_Semaine_11_2026.pdf): Suites.
+
+[Colle 12](../pdf/MPSI_Semaine_12_2026.pdf): Ensembles et applications.
